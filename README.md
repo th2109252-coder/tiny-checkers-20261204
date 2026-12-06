@@ -46,7 +46,9 @@ about 1,000 Elo, settling at the depth-6 house level.
 
 v2 (2026-12-06) retunes the king value from 170 to 140: head-to-head
 matches against v1 over two seeds scored 17/32 (53%). Larger node
-budgets and an endgame king-hunt term were tested and rejected.
+budgets and an endgame king-hunt term were tested and rejected. Its
+practice trial rated 1,004 Elo (10 wins, 5 draws, 9 losses) with the
+live pass finishing in about 130 seconds.
 
 ## License
 
