@@ -44,6 +44,10 @@ advancement, random tie-breaks) the engine scored about 70% over 12 games.
 On the kit's practice trials (real house ladder, real clock) it rated
 about 1,000 Elo, settling at the depth-6 house level.
 
+v2 (2026-12-06) retunes the king value from 170 to 140: head-to-head
+matches against v1 over two seeds scored 17/32 (53%). Larger node
+budgets and an endgame king-hunt term were tested and rejected.
+
 ## License
 
 MIT — see `LICENSE`.
