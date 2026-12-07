@@ -39,9 +39,8 @@ like `c3d4` / `a3c5e7`, and resigns with `/resign` when lost.
 
 ## Local testing
 
-Against a replica of the bounty baseline (fixed depth 7, material +
-advancement, random tie-breaks) the engine scored about 70% over 12 games.
-On the kit's practice trials (real house ladder, real clock) it rated
+Against a replica of the bounty baseline (fixed depth 7) the engine
+scored about 70% over 12 games; on the kit's practice trials it rated
 about 1,000 Elo, settling at the depth-6 house level.
 
 v2 (2026-12-06) retunes the king value from 170 to 140: head-to-head
@@ -49,6 +48,11 @@ matches against v1 over two seeds scored 17/32 (53%). Larger node
 budgets and an endgame king-hunt term were tested and rejected. Its
 practice trial rated 1,004 Elo (10 wins, 5 draws, 9 losses) with the
 live pass finishing in about 130 seconds.
+
+v3 (2026-12-07) retunes the king value from 140 to 155: ahead of 140
+across three head-to-head seeds (19/36 combined; 120 and 150 scored
+worse). Budgets are unchanged from v2 and CPU time per move matches
+v2 (worst move under 0.6 s), keeping the trial clock safe.
 
 ## License
 
